@@ -47,7 +47,7 @@ Learnify is a fully responsive static landing page built exclusively with **HTML
 ## Screenshots
 
 ### Desktop View
-![Desktop Screenshot](images/screenshot-desktop.png)
+![Desktop Screenshot](images/screenshot-desktop.PNG)
 
 ### Mobile View
 ![Mobile Screenshot](images/screenshot-mobile.png)
