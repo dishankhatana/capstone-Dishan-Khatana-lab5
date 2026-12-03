@@ -37,3 +37,17 @@ Learnify is a fully responsive static landing page built exclusively with **HTML
 1. Clone the repository:
    ```bash
    git clone [https://github.com/dishankhatana/capstone-Dishan-Khatana-lab5.git](https://github.com/dishankhatana/capstone-Dishan-Khatana-lab5.git)
+   ```
+2. Open the project folder and double-click `index.html` (or launch it with the VS Code **Live Server** extension) to view it in any modern browser.
+
+## Live Demo (GitHub Pages)
+
+- **Live Site:** [https://dishankhatana.github.io/capstone-Dishan-Khatana-lab5/](https://dishankhatana.github.io/capstone-Dishan-Khatana-lab5/)
+
+## Screenshots
+
+### Desktop View
+![Desktop Screenshot](images/screenshot-desktop.png)
+
+### Mobile View
+![Mobile Screenshot](images/screenshot-mobile.png)
